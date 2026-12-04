@@ -19,6 +19,13 @@
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,tailwind,git,github,vscode" />
 </p>
 
+<h2 align="center">GitHub Stats</h2>
+
+<p align="center">
+  <img height="170" src="https://github-readme-stats.vercel.app/api?username=Rowanmahmoudibrahim&show_icons=true&hide_border=true&bg_color=0D1117&title_color=8B5CF6&icon_color=2F81F7&text_color=ffffff" />
+  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Rowanmahmoudibrahim&layout=compact&hide_border=true&bg_color=0D1117&title_color=8B5CF6&text_color=ffffff" />
+</p>
+
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6D28D9&height=100&section=footer" />
 </p>
