@@ -19,13 +19,6 @@
   <img src="https://skillicons.dev/icons?i=html,css,bootstrap,js,react,tailwind,git,github,vscode" />
 </p>
 
-<h2 align="center">Connect With Me</h2>
-
-<p align="center">
-  <a href="https://github.com/Rowanmahmoudibrahim"><img src="https://img.shields.io/badge/GitHub-6D28D9?style=for-the-badge&logo=github&logoColor=white" /></a>
-  <a href="رابط-اللينكدإن-بتاعك"><img src="https://img.shields.io/badge/LinkedIn-2F81F7?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
-</p>
-
 <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6D28D9&height=100&section=footer" />
 </p>
