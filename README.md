@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:6D28D9,100:2F81F7&height=220&section=header&text=Rowan%20Mahmoud&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=40" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:6D28D9,100:2F81F7&height=200&section=header&text=Rowan%20Mahmoud&fontSize=50&fontColor=ffffff&animation=fadeIn&fontAlignY=38" />
 </p>
 
 <p align="center">
@@ -20,5 +20,5 @@
 </p>
 
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=slice&color=0:2F81F7,100:6D28D9&height=100&section=footer" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2F81F7,100:6D28D9&height=100&section=footer" />
 </p>
