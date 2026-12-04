@@ -1,5 +1,5 @@
 <h1 align="center">Hi, I'm Rowan 👋</h1>
 
 <p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Software+Graduate;Learning+React;Building+Projects" alt="typing animation" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&pause=1000&color=2F81F7&center=true&vCenter=true&width=500&lines=Frontend+Developer;Learning+React;Building+Projects" alt="typing animation" />
 </p>
